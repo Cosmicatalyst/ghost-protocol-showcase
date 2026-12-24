@@ -1,0 +1,14 @@
+# Roblox binary place files - not text, terrible diffs
+*.rbxl
+*.rbxlx
+*.rblx
+*.rbxl.lock.json
+*.rbxlx.lock.json
+
+# Studio local artifacts
+*.audit
+*.tmp
+
+# OS noise
+.DS_Store
+Thumbs.db
