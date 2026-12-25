@@ -1,0 +1,2 @@
+-- Intentionally empty: replaces the default Roblox animations.
+-- Movement is animated by Client.Combat.Locomotion.
